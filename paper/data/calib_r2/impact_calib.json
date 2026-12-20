@@ -1,0 +1,50 @@
+{
+  "segformer_f3nom_s1": {
+    "phi_instances": 1.5064035630108303,
+    "phi_area": 0.45794856776611387
+  },
+  "segformer_f3nom_s2": {
+    "phi_instances": 1.184247256122489,
+    "phi_area": 0.5114825756701348
+  },
+  "segformer_f3nom_s3": {
+    "phi_instances": 2.1310339731186287,
+    "phi_area": 0.5224865953667495
+  },
+  "segformer_f3ord_s1": {
+    "phi_instances": 1.8563755372271715,
+    "phi_area": 0.479560117137721
+  },
+  "segformer_f3ord_s2": {
+    "phi_instances": 1.7739674432851258,
+    "phi_area": 0.4713282985039745
+  },
+  "segformer_f3ord_s3": {
+    "phi_instances": 1.3120608248620385,
+    "phi_area": 0.45506662355272237
+  },
+  "segformer_j6none_s1": {
+    "phi_instances": 1.2702874796797123,
+    "phi_area": 0.5009943192997242
+  },
+  "segformer_j6none_s2": {
+    "phi_instances": 2.6120435892776777,
+    "phi_area": 0.4934980983020951
+  },
+  "segformer_j6none_s3": {
+    "phi_instances": 1.1249333119213407,
+    "phi_area": 0.46675424139243055
+  },
+  "segformer_j6ord_s1": {
+    "phi_instances": 1.7086639071410608,
+    "phi_area": 0.43696928475649144
+  },
+  "segformer_j6ord_s2": {
+    "phi_instances": 1.1447309677371966,
+    "phi_area": 0.49171406094646597
+  },
+  "segformer_j6ord_s3": {
+    "phi_instances": 1.479268220703165,
+    "phi_area": 0.45895907048171236
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "segformer_f3nom_s3": 2.5,
+  "segformer_j6none_s1": 2.0,
+  "segformer_f3ord_s1": 2.5,
+  "segformer_f3nom_s2": 4.0,
+  "segformer_f3nom_s1": 3.0,
+  "segformer_j6ord_s3": 3.0,
+  "segformer_j6none_s3": 2.5,
+  "segformer_j6none_s2": 1.5,
+  "segformer_j6ord_s2": 4.0,
+  "segformer_f3ord_s3": 2.5,
+  "segformer_j6ord_s1": 2.5,
+  "segformer_f3ord_s2": 2.0
+}
